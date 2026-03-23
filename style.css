@@ -1,0 +1,521 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+/* login*/
+.login {
+    padding: 100px 20px;
+    text-align: center;
+    text-shadow: #0a3d62;
+}
+
+.login-form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-form input {
+    padding: 10px;
+    border: 1px solid #83cbd3;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.login-form button {
+    padding: 10px;
+    background: #ffffff;
+    color: rgb(6, 21, 27);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background: #b1d0eb;
+}
+body {
+    margin: 0;
+}
+
+.login {
+    height: 100vh; /* full screen */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #eef0f1, #cacbcc);
+    color: rgb(40, 66, 114);
+}
+
+.login-form {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-form input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.login-form button {
+    padding: 10px;
+    background: #93a8b9;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* NAVBAR */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+    z-index: 1000;   /* 🔥 ADD THIS */
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* NAV LINKS RIGHT */
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin-left: auto;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    position: relative;
+}
+
+/* Hover underline animation */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: orange;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+/* ABOUT CONTENT */
+.about-content {
+    padding: 50px 80px;
+    text-align: center;
+}
+
+.about-content h2 {
+    margin-top: 20px;
+    color: #0a3d62;
+    font-size: 28px;
+}
+
+.about-content p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #555;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("images/tawangbag.jpg") no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+    position: relative;
+}
+.hero {
+    background: url("images/tawangbag.jpg") no-repeat center/cover;
+   
+
+}
+.hero h3
+ {
+     position: absolute;
+    top: 90px;   /* move to top */
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgb(17, 46, 104);
+    font-size: 40px;
+    margin: 0;
+     white-space: nowrap;   
+}
+
+
+.hero h4 {
+    position: absolute;
+    top: 160px;  /* just below h2 */
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgb(17, 46, 104);
+    margin: 0;
+}
+
+
+
+/* ABOUT */
+
+/* HERO */
+.about-hero {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about-hero h1 {
+    font-size: 40px;
+}
+
+.about-hero p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* MAIN CONTAINER */
+.about-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* BOXES */
+.about-box {
+    background: #f4f4f4;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.about-box h2 {
+    margin-bottom: 10px;
+}
+
+.about-box p {
+    font-size: 14px;
+    color: #555;
+}
+
+.about-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-box li {
+    margin: 8px 0;
+}
+
+/* ACTIVE NAV LINK */
+.nav-links .active {
+    color: orange;
+    font-weight: bold;
+}
+/* PLACES HERO */
+.places-hero {
+    height: 300px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.places-hero h1 {
+    color: white;
+    font-size: 40px;
+}
+
+/* PLACES GRID */
+.places-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 50px;
+}
+
+/* CARD DESIGN */
+.place-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.place-card:hover {
+    transform: scale(1.05);
+}
+
+.place-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.place-card h2 {
+    padding: 10px;
+    color: #0a3d62;
+}
+
+.place-card p {
+    padding: 0 10px 15px;
+    color: #555;
+}
+.place-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+/* BEACH SECTION */
+.beaches {
+    padding: 50px;
+    text-align: center;
+    background: #f5f7fa;
+}
+
+.beaches h1 {
+    margin-bottom: 30px;
+    color: #0a3d62;
+    font-size: 32px;
+}
+
+/* IMPROVED CARD LOOK */
+.place-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.place-card h2 {
+    margin-bottom: 10px;
+    color: #0a3d62;
+}
+
+.place-card p {
+    color: #555;
+    font-size: 15px;
+}
+/* MOUNTAINS SECTION */
+.mountains {
+    padding: 50px;
+    text-align: center;
+    background: #0a3d62;
+}
+
+.mountains h1 {
+    margin-bottom: 30px;
+    color: #d1ecff;
+    font-size: 32px;
+}
+/* TEMPLES SECTION */
+.temples {
+    padding: 50px;
+    text-align: center;
+    background: #0a3d62;
+}
+
+.temples h1 {
+    margin-bottom: 30px;
+    color: #81b0d6;
+    font-size: 32px;
+}
+section {
+    margin-bottom: 40px;
+}
+
+/* CONTACT SECTION */
+.contact {
+    padding: 50px;
+    text-align: center;
+}
+
+.contact h1 {
+    color: #0c4268;
+    margin-bottom: 10px;
+}
+
+/* CONTACT SECTION */
+.contact {
+    padding: 100px 50px 50px; 
+    text-align: center;
+}
+
+.contact h1 {
+    color: #023b5f;
+    margin-bottom: 10px;
+}
+
+/* CONTACT INFO */
+.contact-info {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+/* ICON STYLE */
+.contact-info i {
+    margin-right: 8px;
+    color: #0a3d62;
+}
+
+/* FORM */
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact-form button {
+    padding: 10px;
+    background: #0a3d62;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #074173;
+}
+
+/* FORM */
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact-form button {
+    padding: 10px;
+    background: #0a3d62;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #074173;
+}
+.about {
+    padding: 100px 20px;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.about h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #0a3d62;
+}
+
+.about h2 {
+    margin-top: 20px;
+    color: #333;
+}
+
+.about p {
+    max-width: 600px;
+    margin: 10px auto;
+    font-size: 18px;
+    color: #555;
+}
+
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: black;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
